@@ -6,10 +6,10 @@ const Education = () => {
       id="education"
       className="max-w-7xl mx-auto px-6 lg:px-10 py-16"
     >
-      <div className="border border-gray-200 rounded-3xl p-8 bg-white shadow-sm">
+      <div className="bg-white/60 backdrop-blur-lg border border-white/20 shadow-xl rounded-3xl p-8 hover:shadow-2xl transition-all duration-300">
 
         {/* Heading */}
-        <p className="uppercase tracking-[4px] text-sm text-gray-500 mb-4">
+        <p className="uppercase tracking-[4px] text-sm font-bold text-[#2563eb] mb-4">
           Education
         </p>
 

@@ -12,7 +12,7 @@ const About = () => {
 
         {/* Left */}
         <div>
-          <p className="uppercase tracking-[5px] text-sm text-gray-500 mb-5">
+          <p className="uppercase tracking-[5px] font-bold text-[#2563eb] mb-5">
             About Me
           </p>
 
@@ -49,21 +49,21 @@ const About = () => {
           {/* Contact */}
           <div className="w-[330px] mt-6 rounded-3xl bg-gray-100 p-7 shadow-lg">
 
-            <h3 className="text-xl font-semibold mb-5">
+            <h3 className="text-xl font-semibold text-[#2563eb] mb-5">
               Contact
             </h3>
 
             <div className="space-y-3 text-gray-600">
 
-              <p>📧 karishma@gmail.com</p>
+              <p>📧 karishmar847@gmail.com</p>
 
-              <p>📱 +91 9336541461</p>
+              <p>📱 +919336541461</p>
 
               <p>📍 Lucknow, India</p>
 
               <p>💻 github.com/karishma</p>
 
-              <p>🔗 linkedin.com/in/karishma</p>
+              <p>🔗 www.linkedin.com/in/karishma-rajpoot-8b5bab385</p>
 
             </div>
 
@@ -78,7 +78,7 @@ const About = () => {
       </div>
             {/* Skills & Technologies */}
 
-      <div className="mt-12 border border-gray-200 rounded-3xl p-8">
+      <div id ="skills" className="mt-12 border border-gray-200 rounded-3xl p-8">
 
         <div className="grid md:grid-cols-2 gap-10">
 
@@ -86,19 +86,19 @@ const About = () => {
 
           <div>
 
-            <h3 className="font-semibold text-xl mb-5">
+            <h3 className="font-semibold text-xl text-[#2563eb] mb-5">
               Skills
             </h3>
 
             <ul className="space-y-3 text-gray-600">
 
-              <li>• HTML</li>
+              <li>• HTML5</li>
 
-              <li>• CSS</li>
+              <li>• CSS3</li>
 
               <li>• JavaScript</li>
 
-              <li>• React JS</li>
+              <li>• React.JS</li>
 
               <li>• Responsive Design</li>
 
@@ -110,20 +110,21 @@ const About = () => {
 
           <div>
 
-            <h3 className="font-semibold text-xl mb-5">
+            <h3 className="font-semibold text-xl text-[#2563eb] mb-5">
               Technologies
             </h3>
 
             <div className="flex flex-wrap gap-3">
 
               {[
-                "HTML",
-                "CSS",
+                "HTML5",
+                "CSS3",
                 "JavaScript",
-                "React",
-                "Tailwind",
+                "React.JS",
+                "Tailwind CSS",
                 "Git",
                 "GitHub",
+                
               ].map((item) => (
                 <span
                   key={item}

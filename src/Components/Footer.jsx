@@ -17,9 +17,9 @@ const Footer = () => {
         </p>
 
         <div className="mt-8 space-y-2 text-gray-700">
-          <p>📧 karishma@gmail.com</p>
+          <p>📧 karishmar847@gmail.com</p>
           <p>📞 +91 9336541461</p>
-          <p>📍 India</p>
+          <p>📍 lucknow, India</p>
         </div>
 
         <p className="mt-10 text-sm text-gray-500">

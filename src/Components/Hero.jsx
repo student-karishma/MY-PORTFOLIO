@@ -14,7 +14,8 @@ const Hero = () => {
 
         {/* Right */}
         <div className="mt-5 md:mt-0">
-          <p className="text-xl md:text-2xl text-gray-600 font-medium">
+          <p 
+          className="text-xl md:text-2xl text-[#2563eb]  font-medium">
             Frontend Developer
           </p>
         </div>

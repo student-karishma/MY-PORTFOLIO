@@ -4,10 +4,10 @@ const cards = [
   {
     title: "My Skills",
     items: [
-      "HTML",
-      "CSS",
+      "HTML5",
+      "CSS3",
       "JavaScript",
-      "React JS",
+      "React.JS",
       "Tailwind CSS",
     ],
   },
